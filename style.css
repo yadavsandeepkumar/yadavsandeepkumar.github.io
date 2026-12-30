@@ -1,8 +1,8 @@
-@font-face{font-family:Lato;src:url(fonts/Lato_400Regular.woff) format("woff");font-display:swap}
-@font-face{font-family:Lato;src:url(fonts/Lato_700Bold.woff) format("woff");font-weight:700;font-display:swap}
-@font-face{font-family:Cormorant;src:url(fonts/CormorantGaramond_400Regular.woff) format("woff");font-display:swap}
-@font-face{font-family:Cormorant;src:url(fonts/CormorantGaramond_700Bold.woff) format("woff");font-weight:700;font-display:swap}
-@font-face{font-family:Caveat;src:url(fonts/Caveat_400Regular.woff) format("woff");font-display:swap}
+@font-face{font-family:Lato;src:url(Lato_400Regular.woff) format("woff");font-display:swap}
+@font-face{font-family:Lato;src:url(Lato_700Bold.woff) format("woff");font-weight:700;font-display:swap}
+@font-face{font-family:Cormorant;src:url(CormorantGaramond_400Regular.woff) format("woff");font-display:swap}
+@font-face{font-family:Cormorant;src:url(CormorantGaramond_700Bold.woff) format("woff");font-weight:700;font-display:swap}
+@font-face{font-family:Caveat;src:url(Caveat_400Regular.woff) format("woff");font-display:swap}
 :root{--rail:clamp(218px,17.8vw,274px);--nav:#122b3e;--ink:#1d2f3d;--teal:#106362;--heading:#144955;--gold:#d9b579;--divider:#d6e0e0}
 *{box-sizing:border-box}
 body,h1,h2,h3,p,ol{margin:0}
